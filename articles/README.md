@@ -4,12 +4,12 @@
 
 | 阶段 | 专题 | 可以带走的清单 |
 |---|---|---|
-| 新购与旧额度 | [Pro 200 新购与旧 20× 怎么区分？](./pro-20x-pause-and-renewal.md) | 历史资格、10 月 29 日截止日、当前可售范围与历史订单验收 |
+| 重新订阅 | [Pro 200 新老订阅的额度一样吗？](./pro-20x-pause-and-renewal.md) | 用量调整、可售档位、覆盖影响与历史订单处理 |
 | 评估使用强度 | [Pro 100 够不够？一周用量记录与选档方法](./pro-usage-journal.md) | 可自行填写的用量记录表与判断步骤 |
 | 换档或续费前 | [已有 Plus / Pro，换档与续费前要核对什么？](./pro-upgrade-renewal-checklist.md) | 账号、费用、账期和覆盖影响核对表 |
 | 开通后验收 | [Pro 已开通，但模型入口或可用额度不符合预期怎么办？](../troubleshooting/pro-access-and-usage.md) | 订阅、登录、模型入口和用量的排查顺序 |
 
-- [Pro 专属输入预测 Beta](../README.md#composer-predictions)：客户端、年龄、建议与实际发送的计费边界。
+- [输入预测怎么用](../README.md#composer-predictions) · 支持的账号、客户端和计费方式。
 
 ## 公司采购与相关问题
 

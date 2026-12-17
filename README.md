@@ -2,21 +2,21 @@
 
 <a id="chatgpt-pro-充值代充指南5--20-怎么选astra-用量与支付宝--微信开通2026"></a>
 
-> 最近更新：2026 年 11 月 23 日（本次补充开票申请、领取与报销入口；套餐、模型及其他付款条款保留原核对范围）
+> 更新于 2026 年 12 月 17 日
 
 > **广告 / 商业披露：** 本文包含 PlusGO 的第三方服务介绍与购买链接。PlusGO 与 OpenAI 无隶属或授权关系，不代表 OpenAI 的推荐、认证或背书。第三方付款不能改变支持地区、账号规则或模型开放进度；涉及临时会话凭证时，还需评估账号与隐私风险。
 
-> **当前购买提醒：** OpenAI 现有 Pro 100 / 200 / 500 三档，Pro 200 已恢复新订阅，但新购用量低于旧 $200（20×）方案。符合历史资格的账号在订阅有效期间，旧额度仅保留至 **2026 年 10 月 29 日**，之后按新额度，月价仍为 $200。PlusGO 当前 Pro 100、Pro 200 在售，旧 20× 续订商品隐藏，Pro 500 暂停；按购买页提示确认条件，不再统一要求付款前核验。详见 [新购与旧额度清单](./articles/pro-20x-pause-and-renewal.md)。
+每天都写代码，也不一定需要最高档。偶尔碰到限额，我会先看离下次重置还有多久。如果每周都要停下几次等额度恢复，就值得把 Pro 100、200、500 的月费、用量和常用模型放在一起比较。
 
-每天持续用 ChatGPT 或 Codex 写代码、做研究、处理文件，且明确需要更多使用量，可以直接评估 Pro，不必先购买 Plus。先比较 Pro 100 与 Pro 200；需要 Pro 500 的 Ultrafast 时另核对官方入口，不能从第三方商品名称推断当前可购。轻量使用或现有额度足够的人，继续用 Plus 也可以。
+**只想在 Codex 里用 Ultrafast 加速 GPT-6.2 Sol？** Pro 200 就能用。想在 GPT-6.2 Astra 上开启 Ultrafast，可以考虑 Pro 500。GPT-6.3 Astra 支持的加速选项是 Fast，升到 Pro 500 也不会多出 Ultrafast。
 
-这份指南先比较三档，再说明 Astra、已有订阅换档、公司采购和付款步骤。购买前应同时核对账号条件、有效期、用量与售后安排。
+如果你在找以前的“20×”，现在 Pro 200 新老订阅的额度已统一。已有会员的，先看[剩余天数怎么处理](#upgrade)。
 
 ## 目录
 
 - [Pro 100 / 200 / 500 怎么选](#plans)
-- [Pro 专属输入预测 Beta](#composer-predictions)
-- [Astra 发布后，Pro 用户要注意什么](#astra)
+- [输入预测怎么用](#composer-predictions)
+- [Astra、推理强度与速度设置](#astra)
 - [已有 Plus / Pro，先核对换档影响](#upgrade)
 - [公司统一采购 Pro 与报销](#enterprise)
 - [订阅方式与支付失败](#payment)
@@ -31,7 +31,7 @@
 
 | 现在想解决的问题 | 对应指南 |
 |---|---|
-| Pro 200 新购与旧 20× 额度有什么区别 | [Pro 200 新购、旧额度与历史订单清单](./articles/pro-20x-pause-and-renewal.md) |
+| 曾订过 Pro 200，现在重新订阅的额度一样吗 | [Pro 200 额度与历史订单清单](./articles/pro-20x-pause-and-renewal.md) |
 | 不确定 Pro 100 是否够用，想按自己的工作量判断 | [一周用量记录与选档方法](./articles/pro-usage-journal.md) |
 | 已有 Plus / Pro，准备换档或续费 | [费用、账期与覆盖核对清单](./articles/pro-upgrade-renewal-checklist.md) |
 | 已经开通，但模型入口或可用额度不符合预期 | [开通后的状态与用量排查](./troubleshooting/pro-access-and-usage.md) |
@@ -48,12 +48,11 @@
 | 对比项 | Pro 100 | Pro 200 | Pro 500 |
 |---|---|---|---|
 | 官方美元月价 | $100 / 月 | $200 / 月 | $500 / 月 |
-| 官方购买状态 | 可订阅，按账号结账页确认 | 新订阅已恢复；新额度低于旧 20× | 可订阅，按账号结账页确认 |
-| PlusGO 当前商品 | 在售，页面又称原 5× | 在售，页面又称原 20×；新开通标为 10× | 暂停销售，页面标为 25× |
-| 较适合的需求 | 持续工作，兼顾预算与用量 | 更密集的任务，仍需核对当前额度 | 高用量且需要 Ultrafast，先核对预算与入口 |
-| Ultrafast | 不包含，购买点数也不解锁 | 不包含，购买点数也不解锁 | Pro 档位中仅此档包含，消耗更快 |
+| 每周包含的用量 | 三档中最少 | 高于 Pro 100 | 三档中最多 |
+| 较适合的需求 | Plus 经常不够用，想控制预算 | 频繁运行长任务，或需要给 GPT-6.2 Sol 加速 | Pro 200 仍频繁用完，或需要给更多模型加速 |
+| Ultrafast | 不包含 | 仅 GPT-6.2 Sol Work（Codex 中叫 GPT-6.2 Sol） | 在 Pro 200 基础上增加 GPT-6.2 Astra、GPT-6 Astra、GPT-6.1 Sol |
 
-三档的用量和部分功能不同，不能只按倍数选。第三方的 5× / 10× / 25× 标签不是固定消息数、工作时长或结果质量保证；“原 20×”也不是新购权益。模型、上下文、推理强度、工具使用和缓存影响消耗；Work 与 Codex 共享用量。[官方 Pro 三档](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) · [套餐与用量](https://learn.chatgpt.com/docs/pricing)。
+Pro 三档的 ChatGPT 和 Codex 共用每周额度。同样是找一个 bug，读一个函数和读完整个项目，消耗可能相差很大。模型、推理强度、速度、工具和缓存也会影响用量。**购买点数不会扩大 Ultrafast 支持的模型范围。** [OpenAI Pro 三档比较](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) · [用量说明](https://learn.chatgpt.com/docs/pricing)
 
 我会用这几个问题判断：
 
@@ -64,57 +63,44 @@
 
 拿不准自己的使用强度时，可以填写 [用量记录表](./articles/pro-usage-journal.md#journal)，把任务是否完成、是否被限额打断和后续工作一起看。
 
-旧 20× 不能再按“Pro 100 的四倍”推算新购 Pro 200。旧额度资格和 10 月 29 日截止日另见 [历史额度说明](./articles/pro-20x-pause-and-renewal.md#official-return)，比较时以账号当前 Usage 和新周期提示为准。
+2026 年 10 月 29 日起，Pro 200 新订阅、重新订阅和原订阅的 Work / Codex 用量已统一到此前较高的一档。不必按购买日期区分资格。见[这次调整与历史订单](./articles/pro-20x-pause-and-renewal.md#official-return)。
 
 <a id="还没开过-plus先看这里"></a>
 
-尚未形成稳定需求，可以先看 [Plus 与其他套餐](https://github.com/duck-gogo/chatgpt-plus-tutorial#plans)。需求明确时可直接比较 Pro 100 / 200，但不能默认换档可补差或重置全部额度。只在 Work / Codex 重置前偶尔缺额度，也可评估 [点数与 Reset](https://github.com/duck-gogo/chatgpt-plus-tutorial/blob/main/articles/codex-credits-recharge-guide.md)。
+平时只偶尔遇到限额，可以继续用 [Plus](https://github.com/duck-gogo/chatgpt-plus-tutorial#plans)，比较等待重置和[购买额外点数](https://github.com/duck-gogo/chatgpt-plus-tutorial/blob/main/articles/codex-credits-recharge-guide.md)的成本。需要长期提高用量时，可以直接选 Pro。
 
 ### 已选好档位，如何查看当前报价
 
-先阅读下方 [已有订阅的换档提醒](#upgrade)。若考虑第三方服务，PlusGO 当前 Pro 100 / 200 在售；付款前核对人民币价格、账号条件、付款方式与订单条款：
+如果考虑第三方服务，PlusGO 的 Pro 100、Pro 200 和 Pro 500 在 2026 年 12 月 17 日均在售。下单时再看购买页的价格、可选档位和[已有订阅的处理方式](#upgrade)。
 
 - [查看 Pro 100 当前价格与购买条件](https://plusgo.pro/purchase?sku=pro&utm_source=github-pro&utm_medium=readme&utm_campaign=pro_5x_202609)
-- [查看 Pro 200 当前价格与购买条件](https://plusgo.pro/purchase?sku=pro_max&utm_source=github-pro&utm_medium=readme&utm_campaign=pro_20x_options_202609)
+- [查看 Pro 200 和 Pro 500 的价格与购买条件](https://plusgo.pro/purchase?sku=pro_max&utm_source=github-pro&utm_medium=readme&utm_campaign=pro_20x_options_202609)
 
-销售状态以 [实时商品目录](https://api.plusgo.pro/api/public/catalog) 与购买页为准。截至本次核对，Pro 200 未启用统一付款前核验；**如购买页要求核验，先完成并确认账号再付款**。不要求核验不等于任意账号都适用，付款后仍需回原订单确认目标账号并提交。旧续订商品已隐藏，历史订单按原约定处理；Pro 500 暂停，不作当前购买入口。
+第二个链接默认选中 Pro 200。要买 Pro 500，先切换到 500，再确认开票选项和实付金额。付款后需要回到原订单核对账号、提交办理。**Pro 500 的开通时间以订单页进度为准。**
 
 <a id="astra"></a>
 
-## Astra 发布后，Pro 用户要注意什么
+<a id="astra-发布后pro-用户要注意什么"></a>
 
-GPT-6 Astra 已发布，面向代码、应用和研究中的复杂多步骤工作。可用性仍受开放进度、登录方式、客户端和工作区权限影响；看到发布消息，不代表所有账号和界面同时开放。[Astra 更新说明](https://learn.chatgpt.com/docs/whats-new)、[模型与可用性](https://learn.chatgpt.com/docs/models)。
+## Astra、推理强度与速度设置
 
-现在需要分清两个入口：**普通 Chat 的 GPT-6 Pro 由 Astra 驱动，Pro 三档均包含；Plus 包含的是 Work / Codex 中的 Astra，不包含普通 Chat 的 GPT-6 Pro。** Business、Enterprise 的访问还需核对工作区权限。[官方模型与套餐说明](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt)。
+同样是 Pro，选错模型也可能找不到速度选项。我会先看输入框旁边的模型名称，再点闪电图标确认速度。
 
-普通 Chat 的限额也不等于 Work / Codex 的用量倍数：
+- **用 Pro 200 找 Ultrafast**。在 ChatGPT 网页或桌面端点开模型菜单，到 Older models 里找 GPT-6.2 Sol Work。默认的 GPT-6.2 Sol 没有这个选项。在 Codex 里则直接选 GPT-6.2 Sol。
+- **用 GPT-6.3 Astra**。可以在有 Fast 选项时切换速度。Pro 或 Ultra 表示推理强度，和 Ultrafast 是两项设置。
+- **查额度**。打开 Settings → Usage 看剩余量和重置时间。Instant 的纯文字回复不占用这份周额度，切到更高推理强度后会计入。加速会增加消耗，长任务里等待测试、下载或工具返回的时间也未必缩短。
 
-| 当前个人 Pro 档位 | 普通 Chat 中需留意的关系 | 如何核对 |
-|---|---|---|
-| Pro 100 | GPT-6 Pro 与 GPT-5.6 Sol Pro 共享每周额度 | 查看模型提示与重置时间，切换不另送一份 |
-| Pro 200 | GPT-6 Pro 周额度、Sol Pro 日额度与两模型合计日额度分别受限 | GPT-6 Pro 周额度耗尽可回退到 GPT-5.6 Thinking Medium；另看 Sol Pro 是否仍可用 |
-| Pro 500 | 仍有模型及功能限制 | 按账号提示查看，不按其他档位的旧次数外推 |
-
-当前官方页面已不列旧版每周 50 / 200、每日 170 条为固定承诺，本指南不再据此推算新额度。普通 Chat 看模型提示；Work 与 Codex 共享另一套用量，查看 [Usage](https://chatgpt.com/codex/settings/usage)。达到模型限额不等于订阅失效，不要靠重新充值或购买 Codex 点数保证恢复 Chat 额度。
-
-**当前模型入口：** 10 月 7 日起 GPT-6 逐步进入普通 Chat；付费档位按账号权限使用 GPT-6 Sol 的推理选项，Pro 选项由 Astra 驱动。选择 Latest 会转到新模型，明确选定 GPT-5.6 Sol 的旧对话仍使用 5.6。**GPT-6.1 Sol 是 Work / Codex 的更新，不能直接当成普通 Chat 的同名权益**；具体以客户端模型选择器为准。[模型说明](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt) · [更新记录](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)。
-
-- **持续做复杂任务**：把材料、约束和验收要求准备好，再用实际任务评估效果与消耗。
-- **只缺模型入口**：桌面端手动打开 `Menu → Check for Updates`；Codex CLI 使用 Astra 至少需要 `0.153.0`。公司工作区再联系管理员确认权限。
-- **额度到顶**：看重置时间、剩余额度及可选方案，不要把重新充值视为保证重置。
-- **结果不符合预期**：检查任务范围和材料，必要时拆分任务并人工复核；更高用量不保证结果正确。
-
-展开说明见 [GPT-6 Astra 发布后，Plus 和 Pro 怎么选](https://github.com/duck-gogo/chatgpt-plus-tutorial/blob/main/articles/gpt-6-astra-which-plan.md)。
+看不到预期模型时，先检查登录账号、工作区与客户端版本。具体操作见 [ChatGPT Work 与 Codex 说明](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) 和 [Astra 选档指南](https://github.com/duck-gogo/chatgpt-plus-tutorial/blob/main/articles/gpt-6-astra-which-plan.md)。
 
 <a id="composer-predictions"></a>
 
-### Pro 专属输入预测 Beta：少打字，不是自动执行
+<a id="pro-专属输入预测-beta少打字不是自动执行"></a>
 
-Codex 桌面端的 Composer predictions 面向 **18 岁及以上的个人 ChatGPT Pro 用户**，覆盖受支持地区。使用最新桌面端、本地或 SSH 对话，以及 GPT-6 Astra / GPT-6.1 Sol；普通 Chat 网页或桌面聊天不适用。
+### 输入预测怎么用
 
-回复后可能出现下一条消息建议，不保证每次出现。按 `Tab` 接受后仍应检查、修改，再自行发送；它不会自动发消息或继续任务。默认开启，可在 `Settings → General → Composer → Show predictions` 关闭。
+在支持地区，年满 18 岁的个人 Plus 和 Pro 用户都可以在 Codex 桌面端的本地或 SSH 对话里使用输入预测。部分个人 Pro 账号还可以在 ChatGPT Work 或 Codex 云端对话中使用。
 
-**Beta 期间生成建议不另收费，也不消耗 Codex 用量或点数；真正发送的消息仍按正常规则计量。** 不要把它理解成免费无限执行或无人值守编码。[官方输入预测说明](https://help.openai.com/en/articles/20001601-composer-predictions-in-codex)。
+看到建议后，桌面端按 `Tab` 可将文字放入输入框，修改后再发送。生成建议本身不占用额度或点数，发送后照常计量。[输入预测的适用范围和设置](https://help.openai.com/en/articles/20001601-composer-predictions)
 
 <a id="upgrade"></a>
 
@@ -125,18 +111,11 @@ Codex 桌面端的 Composer predictions 面向 **18 岁及以上的个人 ChatGP
 | 购买方式 | 需要核对 |
 |---|---|
 | OpenAI 账号内变更订阅 | 以官方确认页的费用、生效时间和账单周期为准 |
-| 官方入口：选择 Pro 100 / 200 / 500 | Pro 200 新订阅已恢复；新购不能按旧 20× 额度验收 |
-| PlusGO Pro 100 / 200 新购或覆盖 | 看本次页面的账号条件与周期；覆盖不叠加旧时长，不默认补差 |
-| PlusGO 旧 20× 续订商品 | 当前隐藏，不作为新购入口；原订单按原约定处理 |
-| 历史正常 20× 续订订单 | 到期扣费成功后从原到期日接续 1 个月；安排完成不等于立即延期 |
-| 历史欠费续费／恢复订单 | 按原核验说明与账号页面确认周期，不套用正常续费时间线 |
-| 覆盖后的 Codex 用量 | 可能只补足新旧套餐差额，也可能重置，以账号显示为准 |
+| PlusGO 的 Pro 100 / 200 / 500 | 现有订阅会被覆盖，剩余天数不叠加。核对本次完整价格和新周期 |
+| 曾经购买的 20× 续订订单 | 按购买时的约定查原订单，见[历史订单说明](./articles/pro-20x-pause-and-renewal.md#renewal-status) |
+| 换档后的可用量 | 打开 Settings → Usage 看剩余量与重置时间，换档后不一定回满 |
 
-**不要默认“换档一定能补差、立即生效或重置额度”。** 当前 Pro 200 新购与旧 20× 是不同额度。旧额度资格要求账号在 2026 年 9 月 22 日至 9 月 29 日太平洋时间上午 10 点的窗口内曾有有效 Pro 200；符合条件也仅保留至 10 月 29 日，见 [资格与截止日](./articles/pro-20x-pause-and-renewal.md#official-return)。不要为重置用量先取消重买。[官方说明](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)。
-
-历史 PlusGO 正常 20× 续订不是覆盖重开：订单显示“续订安排已完成”时，到期日不会立刻增加；到期扣费成功后再核对新周期。欠费续费与恢复另按原核验说明验收。**周期接续不代表旧额度永久保留**，详见 [历史订单验收](./articles/pro-20x-pause-and-renewal.md#renewal-status)。
-
-PlusGO 的覆盖与续订流程不替代 OpenAI 官方订阅规则。已有自动续费的订阅，也要到原购买渠道核对后续扣款安排。
+举个例子，原会员还有 5 天，现在用覆盖方式开通一个月，这 5 天不会加在新周期后面。想先用完这 5 天，可以等到期再办。原订阅开了自动续费的，还要到原购买渠道检查下一次扣款。
 
 逐项填写 [换档与续费清单](./articles/pro-upgrade-renewal-checklist.md)，可以在付款前留下费用、账期与覆盖影响的确认记录。
 
@@ -144,12 +123,12 @@ PlusGO 的覆盖与续订流程不替代 OpenAI 官方订阅规则。已有自�
 
 ## 公司统一采购 Pro 与报销
 
-公司可以为员工分别采购个人 Plus、Pro 100 / 200。PlusGO 当前 Pro 500 暂停，旧 20× 续订商品隐藏；历史订单单列确认。批量数量、账号条件、交付与后续续费安排咨询时确认，不承诺永久旧额度。需要统一工作区、成员管理和团队数据政策时，再比较 Business。
+十个人各用自己的账号，可以按每个人的工作量分别选 Plus 或 Pro。需要在同一个工作区管理成员和权限，再看 Business。付款前先问财务，是员工垫付报销，还是公司统一签合同、付款。
 
 我会在付款前准备：
 
 1. 各档套餐的账号数量、使用周期和期望开通时间；
-2. 当前订阅情况，以及需要新开通还是续费；
+2. 现有会员的到期日和对剩余天数的安排；
 3. 报价、预算、合同和付款主体要求；
 4. 发票票种、抬头、税号、开票内容与财务所需材料；
 5. 交付验收、异常联系和后续续费安排。
@@ -158,7 +137,7 @@ PlusGO 的企业采购可沟通报价、合同、对公付款与发票，具体�
 
 完整清单和采购入口见 [公司统一采购 Plus / Pro / Business](https://github.com/duck-gogo/chatgpt-plus-tutorial/blob/main/articles/chatgpt-enterprise-procurement.md)；员工垫付后的凭证准备，见 [Pro 公司报销指南](https://github.com/duck-gogo/chatgpt-plus-tutorial/blob/main/articles/chatgpt-pro-company-reimbursement.md)。
 
-**只需要办理这笔 Pro 订单的发票？** 在 PlusGO 购买页下单时，付款前选「需要开票」并确认开票价，付款后 30 天内从原订单「发票与凭证」申请；也可通过「订单查询」找回订单。在线申请需填写企业全称、税号并设置 6 位领取 PIN，开具后凭 PIN 查看领取二维码；提示联系客服时，提供下单手机号、企业抬头和税号，由客服协助办理与领取。目前只开企业抬头的普通发票，不提供专票；选「不开票」的订单不提供发票，可领取收款凭证。完整步骤见 [Plus / Pro 开票指南](https://github.com/duck-gogo/chatgpt-plus-tutorial/blob/main/articles/chatgpt-plus-invoice-reimbursement.md#怎么开流程)。
+**员工自己下单，怎么开发票？** 在 PlusGO 付款前选「需要开票」，核对并按开票价付款。付款后 30 天内添加客服微信，提供下单手机号、企业抬头和税号，申请电子普通发票。只支持企业抬头，不开专票。选「不开票」的订单可以下载收款凭证。能否报销请先问公司财务。详见 [Plus / Pro 开票指南](https://github.com/duck-gogo/chatgpt-plus-tutorial/blob/main/articles/chatgpt-plus-invoice-reimbursement.md#怎么开流程)。
 
 <a id="payment"></a>
 <a id="国内订阅-chatgpt-pro-常见会卡在哪里"></a>
@@ -186,11 +165,11 @@ PlusGO 的企业采购可沟通报价、合同、对公付款与发票，具体�
 ## 付款前准备清单
 
 - [ ] 自己的 ChatGPT 账号可以正常登录，所在地与使用方式符合支持规则；
-- [ ] 已确认是当前 Pro 100 / 200 商品，还是历史 20× 订单；如页面要求核验，先完成再付款，状态不明先咨询；
-- [ ] 已确认价格、周期及剩余时间的处理；涉及旧额度已核对 10 月 29 日截止日，不将历史续订当成覆盖重开；
+- [ ] 已选好 Pro 100、Pro 200 或 Pro 500，核对本次实付金额。
+- [ ] 已确认新周期从何时开始，原订阅剩余天数和自动续费怎么处理。
 - [ ] 已查看 Usage，理解购买订阅与额度重置是两件事；
 - [ ] 页面展示所需付款方式，订单主体、查询入口和退款条件清楚；
-- [ ] 需要公司采购或合同的，已在付款前确认；在 PlusGO 购买页下单且需要发票的，已选「需要开票」、核对开票价并记下付款后 30 天的申请期限；
+- [ ] 公司统一采购的，已确认合同和付款要求。个人在 PlusGO 下单要开票的，已选开票价，记下付款后 30 天内加客服微信申请。
 - [ ] 理解第三方会话凭证风险，不提供密码或验证码。
 
 <a id="steps"></a>
@@ -198,14 +177,13 @@ PlusGO 的企业采购可沟通报价、合同、对公付款与发票，具体�
 
 ## 开通与验收步骤
 
-以下以 PlusGO 第三方购买流程为例。直接向 OpenAI 或应用商店订阅的用户，沿用原渠道流程；购买第三方服务不能延长官方旧额度截止日。
+以下以 PlusGO 为例。在 ChatGPT 或应用商店直接付款的，按原购买渠道的提示办理。
 
-1. **核对账号**：记录当前套餐和有效期，按购买页确认条件；如要求核验，先完成并确认账号再付款。
-2. **确认商品**：当前 Pro 100 / 200 在售，Pro 500 暂停，旧续订商品隐藏；核对完整费用、周期、覆盖与售后，不将原 20× 名称当成新购额度。
-3. **完成付款**：按页面提示支付，保存订单号和付款记录；结果不确定时先查询原订单。
-4. **确认目标账号**：支付后仍需回原订单核对目标账号并明确确认提交；需更新 Session 时只用该订单提供的入口，按实际提示核验、确认。覆盖影响应在付款及确认开通前读清。
-5. **等待原订单结果**：按预计时间查询，超过说明时间仍无变化时凭订单联系售后，不重复购买。
-6. **验收订阅与用量**：核对套餐和有效期；历史续订按原约定区分安排完成与扣费后的新周期。Usage、Chat 模型限额及入口另外检查，不保证额度全满或继续保留旧 20×。
+1. **选档位。** 确认个人账号可以登录，看清有效期和覆盖提醒，再核对开票选项、金额与售后条件。
+2. **付款并留好订单号。** 支付宝或微信已扣款，页面却关了，可以用下单手机号查原订单，不要再付一次。
+3. **回原订单确认账号。** 看清目标邮箱，读完覆盖提醒，确认后主动提交。Session 是敏感凭证，只能在核对无误的原订单中按提示填写，不要私发给客服或发截图。
+4. **查进度。** 付款并提交账号资料后，Pro 100 和 Pro 200 平均约 2 分钟开通。Pro 500 的开通进度以订单页为准。等候较久可以凭订单号联系客服。
+5. **核对结果。** 在自己的 ChatGPT 账号里看套餐和有效期，再到 Usage 核对可用量。
 
 套餐、模型入口和用量出现不一致时，按 [开通后排查步骤](./troubleshooting/pro-access-and-usage.md) 分别检查，不要直接重复购买。
 
@@ -230,7 +208,7 @@ PlusGO 的企业采购可沟通报价、合同、对公付款与发票，具体�
 
 ### 没买过 Plus，可以直接买 Pro 吗？
 
-可以直接比较 Pro 100 / 200，无需先买 Plus。官方另有 Pro 500，PlusGO 当前该档暂停。支持地区和账号规则仍需遵守，新购 Pro 200 不是旧 20×，轻量使用者可以继续选择 Plus。
+可以。看自己的账号有哪些可选档位，直接比较 Pro 100、200、500。先估算每周需要跑多少任务，轻量使用者也可以继续用 Plus。
 
 <a id="pro-20-是不是不限量"></a>
 
@@ -242,7 +220,7 @@ PlusGO 的企业采购可沟通报价、合同、对公付款与发票，具体�
 
 ### Pro 100 买完不够用，能补差价吗？
 
-不能默认补差价。Pro 200 新订阅已恢复，先看官方变更确认页或第三方当前购买条件，确认金额、剩余价值与生效时间。先分清 Chat 限额与 Work / Codex 用量，换档不保证额度全满；旧 20× 资格与截止日另核对 [历史额度说明](./articles/pro-20x-pause-and-renewal.md#official-return)。
+先看变更确认页收取的金额、生效时间和剩余天数怎么处理，别直接按两档月费的差价算。若只是本周用完了额度，先看重置时间，再决定要不要升档。
 
 ### 买 Pro 能马上看到 Astra 吗？
 
@@ -256,11 +234,19 @@ PlusGO 的企业采购可沟通报价、合同、对公付款与发票，具体�
 
 **退出前先确认购买账号的邮箱与登录方式**，收据邮箱可能不同；Apple 隐藏邮箱账号用原 Apple 账号的“继续使用 Apple”。确认后再重新登录，App 内购可按 App 的 Restore purchases 同步。仍异常时保存脱敏记录、查询原订单并联系对应渠道，不反复下单或公开凭据。[官方排查顺序](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)。
 
+<a id="refund"></a>
+
+### 在 PlusGO 买 Pro 200，退款规则和 Pro 100 一样吗？
+
+**一样。** 经核实未成功开通，支付宝或微信支付的款项全额原路退回。使用预付款结算的，订单核实取消后恢复对应余额。
+
+已开通后，如果在保障期内订阅提前异常回退为 Free，凭订单号联系客服。符合 30 天掉订阅保障的，核实后按实付金额 × 剩余天数 ÷ 30 计算退款。账号受限制、暂停或停用不属于这项保障。
+
 <a id="20-已安排续订到期时间没变是失败了吗"></a>
 
 ### 历史 20× 订单已安排续订，到期时间没变，是失败了吗？
 
-不一定。这是历史正常续订订单的到期扣费安排，成功后才延长周期；欠费续费和恢复按原核验说明验收。旧续订商品当前隐藏，原订单继续查询；周期接续不保证 10 月 29 日后仍有旧额度。按 [历史订单排查](./articles/pro-20x-pause-and-renewal.md) 联系原渠道，不重复下单。
+如果原订单约定到期扣费，扣费成功后才会更新有效期。查[历史订单说明](./articles/pro-20x-pause-and-renewal.md#renewal-status)，结果不明先联系原渠道。
 
 ### 公司多人使用 Pro，可以统一付款吗？
 
@@ -282,6 +268,8 @@ PlusGO 的企业采购可沟通报价、合同、对公付款与发票，具体�
 - 更新记录只记录实际内容变化。文档不能代替账号实时状态、购买确认页或公司采购约定。
 
 ## 更新记录
+
+- 2026-12-17 更新三档用量、Ultrafast 支持的模型、开通步骤、退款规则和企业开票方式。
 
 - 2026-11-23：补充 Pro 订单的开票选择、30 天申请期限、在线与客服领取方式，链接详细开票指南并更新付款前清单。
 - 2026-10-13：同步 Pro 100 / 200 / 500、Pro 200 新购与旧额度 10 月 29 日截止日；更新 PlusGO 在售与隐藏商品、条件式核验，保留历史订单；补充 GPT-6 / GPT-6.1、输入预测 Beta 及付款后账号确认顺序。

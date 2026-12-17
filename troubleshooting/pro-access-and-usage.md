@@ -1,6 +1,6 @@
 # Pro 已开通，但模型入口或可用额度不符合预期怎么办？
 
-> 最近核对：2026 年 10 月 13 日（Pro 新旧额度、历史订单、登录顺序与当前模型入口）
+> 更新于 2026 年 12 月 17 日
 
 遇到这种情况，我会先暂停新的购买，把订阅、登录、模型入口和用量分开检查。付款成功只能证明这一步的结果，不能单独证明目标账号、档位、模型开放和额度都符合预期。
 
@@ -10,8 +10,8 @@
 |---|---|---|
 | 有付款记录，但目标套餐没出现 | 原订单结果、购买目标与当前登录账号 | 再买一笔相同商品 |
 | 当前或历史 Pro 订单已付款但未生效 | 是否回原订单核对目标账号并主动确认提交 | 用新商品替换未决原订单 |
-| 20× 显示续订安排完成，到期时间却没变 | 本次是否为到期自动扣费安排、扣费是否已完成 | 当成立即覆盖失败再下一单 |
-| 20× 扣款失败、不可用或已变 Free | 原渠道账单、通知邮件与订阅是否终止 | 假定曾开通过就一定能重新购买 |
+| 历史 20× 订单显示续订安排完成，到期时间却没变 | 本次是否为到期自动扣费安排、扣费是否已完成 | 当成立即覆盖失败再下一单 |
+| 历史 20× 订单扣款失败、不可用或已变 Free | 原渠道账单、通知邮件与订阅是否终止 | 假定曾开通过就一定能重新购买 |
 | 已显示 Pro，但 Codex 用量或功能像另一个账号 | 登录方式、账号和工作区 | 公开上传登录文件或凭据 |
 | 订阅正常，但找不到 Astra 等模型 | 客户端、模型选择器与实际开放范围 | 仅凭模型名称再买一次订阅 |
 | Pro 有效，但提示限额或用量不足 | 限额对应的窗口、重置时间与功能 | 假定续费或覆盖能保证全部重置 |
@@ -23,7 +23,7 @@
 
 如果付款或订单还没有明确结果，回到原购买渠道查询。超过其说明时间仍无变化时，通过对应支持入口处理，不重复下单。已有订阅换档的人，也要复查 [付款前确认的账期与覆盖条件](../articles/pro-upgrade-renewal-checklist.md)。
 
-**先分清当前商品与历史订单：** PlusGO 当前 Pro 100 / 200 在售，旧续订商品隐藏，Pro 500 暂停。历史正常续订安排完成不立即延期，扣费后才确认新周期；欠费续费与恢复按原核验说明验收。新购 Pro 200 不是旧 20×，符合资格的旧额度也只保留至 10 月 29 日。见 [新购与旧额度清单](../articles/pro-20x-pause-and-renewal.md)。
+在 PlusGO 付款后，先用下单手机号找到原订单，看是否已核对邮箱并提交。Pro 500 的开通进度看原订单。历史 20× 续订订单如约定到期扣费，安排完成时不会立刻延长有效期。见[额度变化与历史订单](../articles/pro-20x-pause-and-renewal.md)。
 
 若已变 Free，**退出前先在 Settings → Account 确认购买账号邮箱与登录方式**，收据邮箱可能不同。Apple 隐藏邮箱账号用原 Apple 账号的“继续使用 Apple”。确认后再退出重登；App 内购按 App 的 Restore purchases 同步。仍异常由原渠道核实账单，不重复买。[官方登录排查](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) · [历史订单验收](../articles/pro-20x-pause-and-renewal.md#renewal-status)。
 
@@ -38,28 +38,28 @@
 
 确认登录错误时，在自己的设备上使用正常退出、登录流程。不要上传认证文件、完整 Session、Cookie 或访问凭据来求助，也不要把凭据交给陌生人代查。
 
-## 第三步：检查模型入口，而不是只看发布消息
+<a id="第三步检查模型入口而不是只看发布消息"></a>
+
+## 第三步：检查模型与速度选项
 
 在实际使用的客户端查看模型与推理设置。ChatGPT 桌面端和 Work 的模型控件位于输入框附近；Codex CLI 可用 `/model` 查看可选项。先确认客户端版本与设置，再核对自己账号实际出现的选项。[模型选择与可用性](https://learn.chatgpt.com/docs/models)
 
 需要注意：
 
-- Work / Codex 的模型说明，不能直接当作普通 Chat 的权益列表。
+- 查看模型名称和所处界面。同一款模型在 ChatGPT 与 Codex 里可能用不同的名字。
 - 可用性受开放进度、登录方式和客户端影响；不同界面不一定同时出现同一个选项。
 - 在公司管理的工作区中使用时，先确认当前工作区和相应权限，必要时联系管理员。
 - 更新客户端可以排除部分界面或兼容问题，但不会自动授予账号没有的访问权限。
-- Astra 需要 Codex CLI `0.153.0` 或更新版本；桌面端手动检查 `Menu → Check for Updates`，即使刚点过自动更新也再确认一次。
+- Codex CLI 用 ChatGPT 登录时，GPT-6.3 Astra 要求版本 0.177.1 或以上，GPT-6.2 Astra 和 GPT-6.2 Sol 要求 0.166.0 或以上。桌面端可通过 `Menu → Check for Updates` 更新后重启。
 - 不要通过手填隐藏名称或照抄他人的配置，把“可以填写模型名”理解为“已获得使用权”。
 
-普通 Chat 的 GPT-6 Pro 由 Astra 驱动，Pro 三档与符合权限的 Business / Enterprise 可用；Plus 包含 Work / Codex Astra，不包含 Chat 的 GPT-6 Pro。GPT-6 正逐步进入 Chat；GPT-6.1 Sol 是 Work / Codex 的更新，不能跨界面推断权限。[官方模型说明](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt)。Pro 输入预测另有年龄、桌面端、本地／SSH 与模型条件，见 [Beta 与计费边界](../README.md#composer-predictions)。
+**在 Pro 200 里找不到 Ultrafast？** ChatGPT 里打开 Older models，选择 GPT-6.2 Sol Work，默认的 GPT-6.2 Sol 没有这个选项。在 Codex 里选择 GPT-6.2 Sol，再查看闪电图标。GPT-6.3 Astra 只有 Fast 加速选项。见[速度设置](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)和[客户端要求](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)。输入预测另看[适用范围](../README.md#composer-predictions)。
 
 ## 第四步：查看具体限额与重置时间
 
 打开 [Usage](https://chatgpt.com/codex/settings/usage)，记录页面显示的限额名称、已用或剩余口径、重置时间。Codex CLI 也可用 `/status` 查看。不要把会员到期日和用量重置时间当成同一个时间点。[用量查询](https://learn.chatgpt.com/docs/pricing#where-can-i-see-my-current-usage-limits)
 
-Work 与 Codex 共享用量；并行任务、上下文、模型和推理设置都会影响消耗。还要核对提示是否来自某个单独功能，而不是套餐的通用窗口。20× 不能理解成所有任务与功能不限量。[用量边界](https://learn.chatgpt.com/docs/pricing#what-are-the-usage-limits-for-my-plan)
-
-如果提示来自普通 Chat 的 GPT-6 Pro，按 [Chat 限额关系](../README.md#astra) 排查：Pro 100 的 GPT-6 Pro 与 Sol Pro 共享周额度；Pro 200 的周额度耗尽可回退到 GPT-5.6 Thinking Medium，Sol Pro 仍受其日额度与合计日额度限制。当前具体上限看账号，不套用旧固定条数。[官方限额说明](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt)。模型受限不等于掉订阅，Codex 点数不保证解除 Chat 限制。
+Pro 在 ChatGPT 和 Codex 中共用周额度。如果本周在 ChatGPT 做了大量文件分析，Codex 可用量也可能减少。若只在某个功能或模型上看到限制，先记下具体提示。购买点数不能解锁套餐不支持的速度选项。[用量边界](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)
 
 如果刚覆盖或换档，不要据此假定额度必然全满；回看本次购买条件与账号显示。页面数据似乎有误、重置后仍不符合预期时，保留时间与脱敏提示，联系对应支持方核对。
 

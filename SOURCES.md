@@ -1,17 +1,18 @@
 # ChatGPT Pro 资料索引
 
-> 最近增补核对：2026 年 10 月 13 日（Pro 三档、新旧额度与截止日、当前商品、GPT-6 / GPT-6.1、输入预测及付款后账号确认；其他条目保留原核对范围）
+> 更新于 2026 年 12 月 17 日
 
 ## OpenAI 产品资料
 
 | 资料 | 适用问题 | 使用边界 |
 |---|---|---|
-| [OpenAI Pro 三档说明](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) | Pro 100 / 200 / 500、Pro 200 恢复新订阅、旧额度资格 | 新购低于旧 20×；资格窗口为 9 月 22 日至 9 月 29 日太平洋时间上午 10 点，旧额度仅保留至 10 月 29 日 |
+| [OpenAI Pro 三档说明](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) | 三档月费、周额度和 Ultrafast | Pro 200 只支持 GPT-6.2 Sol Work（Codex 中为 GPT-6.2 Sol）加速，Pro 500 另含三款模型 |
+| [ChatGPT Work 和 Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) | 查找模型、调整推理强度与速度 | 推理强度和加速选项分别设置，能否选择取决于模型、套餐和客户端 |
 | [GPT-6 与其他 ChatGPT 模型](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt) | Chat 模型、权限、共享限额与回退 | 不套用旧固定条数或 Work / Codex 同名型号，具体看账号提示 |
-| [ChatGPT Release Notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) | GPT-6.1 Sol、普通 Chat GPT-6 与输入预测 Beta | 区分 Work / Codex 与 Chat；发布不代表所有账号立即开放 |
+| [ChatGPT Release Notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) | 2026 年 10 月 29 日 Pro 200 用量统一 | 9 月预告的降额已取消，当前权益看三档说明 |
 | [ChatGPT Work / Codex 定价与用量](https://learn.chatgpt.com/docs/pricing) | Pro 用量档位、共享用量、消耗因素和限额查询 | 消息估计不是固定保证；当前额度与重置时间看账号页面 |
 | [模型与可用性](https://learn.chatgpt.com/docs/models) | Work / Codex 模型、推理设置、客户端 | 不能替代普通 Chat 权益，按当前选择器核对 |
-| [Composer predictions in Codex](https://help.openai.com/en/articles/20001601-composer-predictions-in-codex) | Pro 输入预测 Beta 的年龄、桌面端、对话及模型条件 | 生成建议不收费、不自动发送；实际发送正常计量 |
+| [Composer predictions](https://help.openai.com/en/articles/20001601-composer-predictions) | 输入预测的年龄、套餐、界面与模型条件 | 建议不会自动发出去，实际发送后正常计量 |
 | [What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) | Plus / Pro 已扣款却显示 Free | 退出前先确认账号与登录方式，收据邮箱可能不同；Apple 隐藏邮箱与 App 内购另核对 |
 | [登录方式](https://learn.chatgpt.com/docs/auth) | ChatGPT 订阅登录与 API 按量计费的区别 | 个人 Pro 包含用量与 API 账单分开；不要公开认证文件或凭据 |
 
@@ -19,13 +20,13 @@
 
 ## 第三方购买条件
 
-第三方商品、官方订阅与历史额度分别确认。见 [换档提醒](./README.md#upgrade) 和 [报价入口](./README.md#plans)：当前 Pro 100 / 200 在售，Pro 500 暂停，旧 20× 续订商品隐藏；新购 Pro 200 不是旧 20×，历史订单按原约定处理。
+在 PlusGO 购买 Pro 前，先看[当前套餐和可售状态](https://plusgo.pro/plans)，再核对已有会员的[覆盖影响](./README.md#upgrade)。付款后回原订单确认账号并提交。Pro 500 要看订单进度。
 
-[实时商品目录](https://api.plusgo.pro/api/public/catalog) 与 [购买页](https://plusgo.pro/purchase?sku=pro_max) 用于核对当前范围和条件。Pro 200 当前未统一启用付款前核验；如页面要求，先完成并确认账号再付款，付款后仍须回原订单明确提交。无预核验不代表所有账号都适用，旧静态页面也不能替代当前销售状态。
+Pro 100 和 Pro 200 的退款规则相同。需要企业抬头电子普通发票的，按开票价付款，付款后 30 天内加客服微信申请。详见[帮助中心](https://plusgo.pro/help)。
 
 ## 专题入口
 
-- [Pro 200 新购、旧 20× 额度与历史订单](./articles/pro-20x-pause-and-renewal.md)
+- [Pro 200 额度变化与历史订单](./articles/pro-20x-pause-and-renewal.md)
 - [一周用量记录与选档方法](./articles/pro-usage-journal.md)
 - [换档与续费核对清单](./articles/pro-upgrade-renewal-checklist.md)
 - [开通后的状态与用量排查](./troubleshooting/pro-access-and-usage.md)
